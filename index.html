@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assalam Lifeskill - Kembangkan Potensi Diri di Dunia Digital</title>
+    <!-- Memuat Tailwind CSS dari CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Tailwind untuk menggunakan font Inter -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Style tambahan untuk shadow yang lebih dalam pada Contact Card */
+        .shadow-3xl {
+            box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        /* Gaya untuk ikon sosial media */
+        .social-icon {
+            @apply w-10 h-10 p-2 rounded-full transition duration-300;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Navbar dan Navigasi -->
+    <header class="sticky top-0 bg-white shadow-lg z-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#home" class="text-2xl font-bold text-teal-600 hover:text-teal-800 transition duration-300">
+                Assalam Lifeskill
+            </a>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#home" class="text-gray-600 hover:text-teal-600 font-medium transition duration-300">Beranda</a>
+                <a href="#about-us" class="text-gray-600 hover:text-teal-600 font-medium transition duration-300">Tentang Kami</a>
+                <a href="#about" class="text-gray-600 hover:text-teal-600 font-medium transition duration-300">Lifeskill Digital</a>
+                <a href="#digital-ethic" class="text-gray-600 hover:text-teal-600 font-medium transition duration-300">Etika Digital</a>
+                <a href="#contact" class="text-gray-600 hover:text-teal-600 font-medium transition duration-300">Kontak Kami</a>
+            </nav>
+            <!-- Tombol Hamburger untuk Mobile -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 hover:text-teal-600 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Menu Mobile yang Tersembunyi -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+            <a href="#home" class="block py-3 px-4 text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition duration-300 border-t" onclick="toggleMenu()">Beranda</a>
+            <a href="#about-us" class="block py-3 px-4 text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition duration-300" onclick="toggleMenu()">Tentang Kami</a>
+            <a href="#about" class="block py-3 px-4 text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition duration-300" onclick="toggleMenu()">Lifeskill Digital</a>
+            <a href="#digital-ethic" class="block py-3 px-4 text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition duration-300" onclick="toggleMenu()">Etika Digital</a>
+            <a href="#contact" class="block py-3 px-4 text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition duration-300" onclick="toggleMenu()">Kontak Kami</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Bagian 1: Home Utama (Fokus Digital) -->
+        <section id="home" class="min-h-screen flex items-center bg-white py-20 relative overflow-hidden">
+            <!-- Dekorasi Modern: Lingkaran Gradient Latar Belakang -->
+            <div class="absolute inset-0 bg-gradient-to-br from-teal-50 to-indigo-50 opacity-70"></div>
+            
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-gray-900 mb-4 leading-tight">
+                    Menguasai Interaksi dan Keamanan <span class="text-teal-600">Dunia Digital</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 mb-10 max-w-4xl mx-auto">
+                    Assalam Lifeskill membimbing remaja dan anak muda dalam membangun etika, kecerdasan digital, dan kemampuan praktis untuk sukses dan aman di internet.
+                </p>
+                <div class="space-y-4 sm:space-y-0 sm:space-x-6 flex flex-col sm:flex-row justify-center">
+                    <a href="#about" class="bg-teal-600 hover:bg-teal-700 text-white font-semibold py-4 px-10 rounded-full shadow-xl transition duration-300 transform hover:scale-105 ring-4 ring-teal-300 ring-opacity-50">
+                        Lihat Keterampilan Digital
+                    </a>
+                    <a href="#contact" class="bg-white text-teal-600 border border-teal-600 hover:bg-teal-50 font-semibold py-4 px-10 rounded-full shadow-md transition duration-300 transform hover:scale-105">
+                        Kontak & Gabung Komunitas
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian 2: Tentang Kami (Mission & Social Media) -->
+        <section id="about-us" class="py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-6">Mengenal Assalam Lifeskill: Misi dan Jejak Kami</h2>
+                
+                <div class="max-w-4xl mx-auto text-center">
+                    <p class="text-xl text-gray-600 mb-8">
+                        Kami adalah sebuah inisiatif yang lahir dari kepedulian terhadap masa depan generasi muda di tengah arus digitalisasi. Misi kami sederhana: memastikan setiap individu memiliki bekal kecakapan hidup dan kecerdasan digital yang seimbang untuk menghadapi tantangan global.
+                    </p>
+                    <p class="text-xl font-semibold text-teal-600 mb-12">
+                        Sejak awal, kami berkomitmen menyajikan materi pelatihan yang praktis, relevan, dan berlandaskan etika. Bergabunglah bersama kami untuk menciptakan dampak positif.
+                    </p>
+                </div>
+
+                <!-- Bagian Media Sosial -->
+                <div class="text-center mt-10 p-8 bg-gray-50 rounded-2xl shadow-lg max-w-2xl mx-auto">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Kami Aktif di Media Sosial!</h3>
+                    <p class="text-lg text-gray-600 mb-8">
+                        Dapatkan konten harian tentang tips digital, keamanan, dan netiket. Ayo terhubung:
+                    </p>
+                    <div class="flex justify-center space-x-6">
+                        
+                        <!-- Instagram -->
+                        <a href="https://instagram.com/assalamlifeskill" target="_blank" aria-label="Instagram" class="social-icon bg-pink-600 hover:bg-pink-700 text-white shadow-lg">
+                            <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M12.315 2c2.43 0 2.744.01 3.707.052.978.04 1.755.204 2.533.37l.073.016 4.103 1.059c.277.071.493.218.673.407.18.19.32.408.397.677l.023.082 1.058 4.103c.016.07.03.14.04.21.042.963.052 1.277.052 3.707s-.01 2.744-.052 3.707c-.04.978-.204 1.755-.37 2.533l-.016.073-1.059 4.103a.863.863 0 01-.407.673c-.19.18-.408.32-.677.397l-.082.023-4.103 1.058c-.07.016-.14.03-.21.04-.963.042-1.277.052-3.707.052s-2.744-.01-3.707-.052c-.978-.04-1.755-.204-2.533-.37l-.073-.016-4.103-1.059a.863.863 0 01-.673-.407c-.18-.19-.32-.408-.397-.677l-.023-.082-1.058-4.103c-.016-.07-.03-.14-.04-.21c-.042-.963-.052-1.277-.052-3.707s.01-2.744.052-3.707c.04-.978.204-1.755.37-2.533l.016-.073 1.059-4.103a.863.863 0 01.407-.673c.19-.18.408-.32.677-.397l.082-.023 4.103-1.058c.07-.016.14-.03.21-.04.963-.042 1.277-.052 3.707-.052zM12 7.769a4.231 4.231 0 100 8.462 4.231 4.231 0 000-8.462zM12 15.692a3.692 3.692 0 110-7.384 3.692 3.692 0 010 7.384zm5.04-7.51a1.05 1.05 0 100-2.1 1.05 1.05 0 000 2.1z" clip-rule="evenodd"/></svg>
+                        </a>
+
+                        <!-- Facebook -->
+                        <a href="https://facebook.com/assalamlifeskill" target="_blank" aria-label="Facebook" class="social-icon bg-blue-600 hover:bg-blue-700 text-white shadow-lg">
+                            <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8.01 9.7V15H8v-3h2V9.3a4 4 0 014.28-4.28c.36 0 .74 0 1.11.06V7h-1.42c-1.27 0-1.7 1.05-1.7 1.78V12h3.19l-.76 3h-2.43v6.7C18.56 20.87 22 16.84 22 12z"/></svg>
+                        </a>
+
+                        <!-- X (Twitter) -->
+                        <a href="https://x.com/assalamlifeskill" target="_blank" aria-label="X (Twitter)" class="social-icon bg-gray-900 hover:bg-gray-700 text-white shadow-lg">
+                            <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path d="M18.9 4.3l1.8-1.8H21v3.9l-2.4 2.4-5.3 5.3-4.7 4.7H1.5l1.8-1.8L4 18.5V20h3.5l1.8-1.8 7.4-7.4 3.9-3.9V4.3zM9.5 13.5L4 8l5.5 5.5zM12 21h7.5V18h-3.3l-1.8-1.8H12zM21 3.5V6H17V3.5h4z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian 3: Lifeskill Digital (Grid Fitur Modern) -->
+        <section id="about" class="py-24 bg-gray-50">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-6">Fokus Utama Assalam Lifeskill</h2>
+                <p class="text-center text-xl text-gray-600 mb-16 max-w-3xl mx-auto">
+                    Program kami dirancang untuk membekali Anda dengan tiga pilar kunci untuk sukses, beretika, dan aman di ruang digital.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    
+                    <!-- Card 1: Netiket dan Komunikasi Digital -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-teal-500 flex flex-col items-start">
+                        <div class="text-teal-600 mb-4">
+                            <!-- Icon Keterampilan Komunikasi (Pesan/Bicara) -->
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-3">Komunikasi dan Netiket</h3>
+                        <p class="text-gray-600">
+                            Membangun etika berinteraksi (netiket), komunikasi profesional, dan citra diri yang positif di media sosial, email, dan pesan instan.
+                        </p>
+                    </div>
+
+                    <!-- Card 2: Keamanan Digital & Privasi -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-teal-500 flex flex-col items-start">
+                        <div class="text-teal-600 mb-4">
+                            <!-- Icon Keamanan (Shield/Perisai) -->
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.007 12.007 0 002.944 12c0 3.011 1.057 5.864 3.04 8.134a12.007 12.007 0 008.618-3.04A11.955 11.955 0 0112 21.056c3.011 0 5.864-1.057 8.134-3.04A12.007 12.007 0 0021.056 12a11.955 11.955 0 01-3.04-8.618z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-3">Keamanan Digital & Privasi</h3>
+                        <p class="text-gray-600">
+                            Melindungi diri dari ancaman siber, phishing, dan penipuan online. Fokus pada pengelolaan kata sandi kuat dan menjaga privasi data pribadi.
+                        </p>
+                    </div>
+
+                    <!-- Card 3: Literasi Digital & Berpikir Kritis -->
+                    <div class="bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-teal-500 flex flex-col items-start">
+                        <div class="text-teal-600 mb-4">
+                            <!-- Icon Pemikiran Kritis (Bola lampu/Ide) -->
+                            <svg class="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 21h.01M12 3v1M12 5V4M12 7v1M12 9v1M12 11v1M12 13v1M12 15v1M12 17v1M12 19v1M12 21v1M12 23v1M10 21h4a2 2 0 002-2v-3a2 2 0 00-2-2h-4a2 2 0 00-2 2v3a2 2 0 002 2z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5a1 1 0 102 0 1 1 0 00-2 0zM11 21a1 1 0 102 0 1 1 0 00-2 0zM5 11a1 1 0 100 2 1 1 0 000-2zM19 11a1 1 0 100 2 1 1 0 000-2zM12 12a4 4 0 100-8 4 4 0 000 8z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-3">Literasi Digital Kritis</h3>
+                        <p class="text-gray-600">
+                            Mengasah kemampuan berpikir kritis untuk menyaring informasi, memverifikasi sumber, dan membedakan antara fakta, opini, dan hoaks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian BARU: Etika Digital dalam Tindakan -->
+        <section id="digital-ethic" class="py-24 bg-white">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-6">Etika Digital dalam Tindakan</h2>
+                <p class="text-center text-xl text-gray-600 mb-16 max-w-3xl mx-auto">
+                    Etika bukan hanya teori; ini adalah panduan kita dalam berinteraksi sehari-hari. Pelajari praktik yang benar.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+                    
+                    <!-- Etika 1: Menghormati Hak Cipta -->
+                    <div class="bg-gray-100 p-5 rounded-xl shadow-md border-b-4 border-indigo-400">
+                        <h4 class="font-bold text-lg text-indigo-700 mb-2">Hormati Kreativitas</h4>
+                        <p class="text-sm text-gray-600">
+                            Selalu sebutkan sumber dan berikan kredit (citation) saat menggunakan konten, foto, atau ide milik orang lain.
+                        </p>
+                    </div>
+
+                    <!-- Etika 2: Bahasa Santun -->
+                    <div class="bg-gray-100 p-5 rounded-xl shadow-md border-b-4 border-indigo-400">
+                        <h4 class="font-bold text-lg text-indigo-700 mb-2">Pesan yang Santun</h4>
+                        <p class="text-sm text-gray-600">
+                            Gunakan bahasa yang sopan dan hindari kata-kata kasar atau menyinggung, baik dalam komentar maupun pesan pribadi.
+                        </p>
+                    </div>
+
+                    <!-- Etika 3: Anti-Bullying -->
+                    <div class="bg-gray-100 p-5 rounded-xl shadow-md border-b-4 border-indigo-400">
+                        <h4 class="font-bold text-lg text-indigo-700 mb-2">Tolak Perundungan</h4>
+                        <p class="text-sm text-gray-600">
+                            Jangan pernah ikut menyebarkan kebencian atau melakukan *cyberbullying*. Laporkan konten negatif yang Anda temui.
+                        </p>
+                    </div>
+
+                    <!-- Etika 4: Keseimbangan Waktu -->
+                    <div class="bg-gray-100 p-5 rounded-xl shadow-md border-b-4 border-indigo-400">
+                        <h4 class="font-bold text-lg text-indigo-700 mb-2">Kelola Waktu Layar</h4>
+                        <p class="text-sm text-gray-600">
+                            Jaga keseimbangan antara kehidupan digital dan kehidupan nyata. Jangan biarkan layar mengambil alih seluruh waktu Anda.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian 4: Kontak Kami (Kartu Kontak Bervariasi) -->
+        <section id="contact" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">Siap Transformasi? Hubungi Kami!</h2>
+
+                <div class="max-w-2xl mx-auto bg-white p-8 md:p-12 rounded-2xl shadow-3xl border-t-8 border-teal-600">
+                    <p class="text-center text-lg text-gray-600 mb-8">
+                        Kami siap mendengarkan dan membantu Anda. Pilih cara termudah untuk terhubung dengan tim Assalam Lifeskill.
+                    </p>
+
+                    <!-- Informasi Kontak yang Menonjol -->
+                    <div class="space-y-6 mb-10">
+                        
+                        <!-- Email Card -->
+                        <div class="flex flex-col sm:flex-row items-center bg-teal-50 p-4 rounded-xl shadow-md">
+                            <svg class="w-8 h-8 text-teal-700 sm:mr-4 mb-2 sm:mb-0 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-10 12l-7.2-4.8A2 2 0 014 14V6a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2h-4"></path></svg>
+                            <div class="text-center sm:text-left">
+                                <span class="text-sm font-semibold text-gray-700">Email Utama:</span>
+                                <a href="mailto:assalamlifeskil@gmail.com" class="block text-lg font-bold text-teal-600 hover:text-teal-800 transition duration-300">assalamlifeskil@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <!-- WhatsApp Group Card -->
+                        <div class="flex flex-col sm:flex-row items-center bg-green-50 p-4 rounded-xl shadow-md">
+                            <svg class="w-8 h-8 text-green-700 sm:mr-4 mb-2 sm:mb-0 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12.03 2.01c-5.59 0-10.13 4.54-10.13 10.13 0 1.74.45 3.4.99 4.88l-1.05 3.86 3.96-1.03c1.4.77 3.01 1.18 4.19 1.18h.01c5.59 0 10.13-4.54 10.13-10.13s-4.54-10.13-10.13-10.13zm5.49 14.6c-.19.46-.49.91-.83 1.25-.33.32-.71.58-1.07.74-.36.16-.76.24-1.16.24h-.01c-.81 0-1.61-.25-2.28-.75-.68-.5-1.15-1.16-1.42-1.91-.28-.75-.24-1.57-.02-2.31.22-.75.64-1.43 1.22-1.92.58-.49 1.29-.75 2.08-.75.03 0 .07 0 .1 0 .28 0 .56.03.84.09l.06.01c.07.01.14.03.21.05.07.02.13.04.2.07.45.18.82.5 1.07.86.25.37.38.77.38 1.15s-.13.78-.38 1.15c-.25.37-.62.69-1.07.86-.45.18-.94.27-1.44.27h-.01c-.13 0-.27 0-.4-.01-.39-.03-.78-.12-1.13-.26l-.01-.01c-.04-.01-.08-.03-.12-.05-.09-.04-.17-.08-.25-.13-.08-.05-.15-.1-.23-.16-.07-.06-.14-.13-.2-.2-.06-.07-.12-.14-.18-.22-.05-.08-.1-.17-.14-.26-.04-.08-.07-.17-.09-.26-.03-.09-.04-.19-.04-.28 0-.1.01-.2.03-.3s.05-.2.08-.3c.03-.09.07-.18.12-.26.05-.08.11-.16.18-.23.07-.07.15-.14.23-.2s.17-.12.26-.16c.09-.04.18-.07.27-.08.09-.01.18-.01.27-.01.07 0 .14 0 .21.01l.09.01.24.03c.33.05.66.14.98.27l.07.03c.31.14.6.33.88.58.28.25.53.53.74.84.21.32.38.65.51 1.01.13.36.19.74.19 1.11 0 .37-.06.75-.19 1.11z"/></svg>
+                            <div class="text-center sm:text-left">
+                                <span class="text-sm font-semibold text-gray-700">Gabung Komunitas (WhatsApp Group):</span>
+                                <a href="https://chat.whatsapp.com/KRkPBdooXzhHOoIHXD7qox" target="_blank" class="block text-lg font-bold text-green-600 hover:text-green-700 transition duration-300">
+                                    Klik di Sini untuk Bergabung
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulir Kontak Mockup (Simulasi) -->
+                    <p class="text-center text-sm text-gray-500 mb-4">*Isi formulir ini (hanya simulasi) atau gunakan kontak di atas untuk bertanya langsung.</p>
+                    <form class="space-y-4">
+                        <input type="text" placeholder="Nama Lengkap Anda" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-teal-500 focus:border-teal-500 transition duration-300">
+                        <input type="email" placeholder="Email Anda" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-teal-500 focus:border-teal-500 transition duration-300">
+                        <textarea rows="4" placeholder="Pesan/Pertanyaan Anda" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-teal-500 focus:border-teal-500 transition duration-300"></textarea>
+                        <button type="submit" class="w-full bg-gray-800 hover:bg-gray-700 text-white font-semibold py-3 rounded-lg shadow-lg transition duration-300 transform hover:scale-[1.01]">
+                            Kirim Pesan (Simulasi)
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2024 Assalam Lifeskill. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Logika untuk menampilkan/menyembunyikan menu mobile
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+        document.getElementById('mobile-menu-button').addEventListener('click', toggleMenu);
+
+        // Menutup menu mobile saat link diklik
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+    </script>
+</body>
+</html>
